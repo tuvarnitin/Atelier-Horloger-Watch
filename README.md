@@ -3,27 +3,6 @@
 Next.js (App Router) + TypeScript + Tailwind + React Three Fiber + GSAP ScrollTrigger + Framer Motion.
 Built around the supplied `atelier-horloger-watch.glb`, which is used unmodified.
 
-> **Read this first: build status.** This project was authored in an offline sandbox. Packages could not be installed
-> there, so `npm install`, `next build` and the browser behaviour have **not** been run. What *was* verified: the GLB
-> structure and every offset in the explode layout (against the real geometry), the pure scroll/camera/reassembly logic
-> (unit-checked in Node), and the TypeScript sources (type-checked against stubbed library types, no errors in project
-> code). Expect to spend a few minutes on first-run polish (see "First run" below).
-
-## Run it
-
-```bash
-npm install
-npm run dev        # http://localhost:3000
-npm run build && npm start
-npm run typecheck
-npm run inspect:glb   # lists nodes, bounds, materials of public/models/*.glb
-```
-
-Requires Node 18.18+ (Node 20+ recommended). `next/font/google` downloads Cormorant Garamond and Inter at build time,
-so the first build needs internet access.
-
-## What you get
-
 | # | Section | Behaviour |
 |---|---|---|
 | 01 | Intro | Skippable brand line, once per session, never under reduced motion |
