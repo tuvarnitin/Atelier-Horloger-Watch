@@ -1,0 +1,63 @@
+
+File: /home/claude/atelier-horloger-site/public/models/atelier-horloger-watch.glb  (4.45 MB)
+Generator: THREE.GLTFExporter   glTF 2.0
+Extensions used: none
+Nodes 634  Meshes 248  Materials 17  Textures 5  Animations 0  Skins 0
+
+Scene roots: "Atelier_Horloger_Watch"
+Likely ROOT_NODE for animationConfig.ts: "Atelier_Horloger_Watch"
+
+group              meshes    tris  min x/y/z                 max x/y/z                  notes
+crystal                 2     832    -17.00    3.89  -17.00     17.00    5.10   17.00  
+bezel                 122    5536    -20.45    3.30  -20.45     20.45    4.85   20.45  
+hands                   8     648     -5.93    3.30   -6.00     15.84    4.42    7.81  
+dial                    3    2528    -17.00    2.40  -17.00     17.00    3.04   17.00  
+indices                22     792    -15.70    2.78  -15.70     13.88    3.23   15.70  
+date_frame              4      48     10.16    2.84   -1.89     15.08    3.12    2.15  
+case                   20    7640    -20.17   -4.60  -26.27     21.30    3.30   26.27  
+stem                    1      64     19.40   -1.50   -0.90     22.60    0.30    0.90  
+crown                  31     640     21.80   -3.55   -2.95     25.36    2.35    2.95  
+movement_body           2    1792    -14.55   -4.35  -14.55     14.55   -0.70   14.55  
+main_plate              7     352    -14.00   -4.30  -14.00     14.00   -4.10   14.00  
+jewels                 10    3680     -7.00   -5.05  -13.00     10.00   -3.85    2.00  
+balance_wheel           4    1548    -12.05   -5.05  -12.05     -4.95   -4.35   -4.95  
+rotor                   2     504     -9.90   -5.60   -6.78     16.68   -4.70   16.68  
+case_gasket             1    2304    -17.35   -5.15  -17.35     17.35   -4.25   17.35  
+crystal_gasket          1    1920    -16.65    3.31  -16.65     16.65    3.69   16.65  
+gear_1                  1     388    -11.20   -4.85   -9.68     -0.80   -4.50    0.68  
+gear_2                  1     324     -1.60   -4.80   -6.78      5.60   -4.50    0.38  
+gear_3                  1     356      2.60   -4.80  -10.40     11.40   -4.50   -1.60  
+gear_4                  1     260     -3.60   -4.80  -11.57      1.60   -4.50   -6.43  
+back                  133    5248    -17.70   -6.40  -17.70     17.70   -4.60   17.70  
+bracelet_a             90    4680     -9.90  -51.47    0.20      9.90   -0.89   30.17  
+bracelet_b             90    4680     -9.90  -51.47  -30.17      9.90   -0.89   -0.20  
+clasp                  15     480     -9.70  -52.92   -6.50      9.70  -50.60    6.50  
+
+Total: 572 mesh nodes, 47244 triangles
+Overall bounds: min [-20.45,-52.92,-30.17]  max [25.36,5.10,30.17]
+
+Materials:
+  0: (unnamed)  base=1,1,1,0.12  metal=0  rough=0  BLEND
+  1: (unnamed)  base=0.17,0.17,0.19,1  metal=1  rough=0.1
+  2: (unnamed)  base=0.93,0.93,0.95,1  metal=1  rough=0.12
+  3: (unnamed)  base=0.95,0.93,0.89,1  metal=0  rough=0.4
+  4: (unnamed)  base=0.02,0.02,0.03,1  metal=0.3  rough=0.5
+  5: (unnamed)  base=  metal=0.25  rough=0.55  textured
+  6: (unnamed)  base=0.23,0.24,0.26,1  metal=1  rough=0.12
+  7: (unnamed)  base=0.27,0.27,0.3,1  metal=1  rough=0.36
+  8: (unnamed)  base=  metal=1  rough=0.25  textured
+  9: (unnamed)  base=0.17,0.17,0.19,1  metal=1  rough=0.3
+  10: (unnamed)  base=  metal=1  rough=0.3  textured
+  11: (unnamed)  base=0.75,0.08,0.24,1  metal=0.2  rough=0.15
+  12: (unnamed)  base=0.92,0.69,0.24,1  metal=1  rough=0.1
+  13: (unnamed)  base=0.1,0.1,0.11,1  metal=0  rough=0.85
+  14: (unnamed)  base=0.84,0.85,0.87,1  metal=1  rough=0.1
+  15: (unnamed)  base=  metal=1  rough=0.28  textured
+  16: (unnamed)  base=  metal=1  rough=0.25  textured
+
+Textures:
+  0: image/png  1259 KB
+  1: image/png  8 KB
+  2: image/png  10 KB
+  3: image/png  1098 KB
+  4: image/png  8 KB

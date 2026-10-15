@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --obsidian: #090a0b;
+  --graphite: #151719;
+  --graphite-2: #242628;
+  --gold: #c7a66a;
+  --silver: #bfc3c7;
+  --ivory: #f1ede4;
+  --muted: #777d82;
+}
+
+html {
+  background: var(--obsidian);
+  color: var(--ivory);
+  scrollbar-gutter: stable;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--obsidian);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Lenis (smooth scroll) required rules */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+.lenis.lenis-scrolling iframe { pointer-events: none; }
+
+::selection {
+  background: rgba(199, 166, 106, 0.35);
+  color: var(--ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@layer components {
+  /* Small spaced labels: used sparingly, for metadata only. */
+  .label {
+    @apply font-sans text-[0.6875rem] font-medium uppercase tracking-label text-muted;
+  }
+
+  .display {
+    @apply font-serif font-light leading-[0.95] tracking-tight text-ivory;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-gradient-to-r from-gold/60 via-white/10 to-transparent;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 border px-6 py-3 font-sans text-sm tracking-wide transition-colors duration-300 ease-luxe;
+  }
+  .btn-primary {
+    @apply border-gold bg-gold text-obsidian hover:bg-ivory hover:border-ivory;
+  }
+  .btn-ghost {
+    @apply border-white/20 text-ivory hover:border-gold hover:text-gold;
+  }
+
+  .ctl {
+    @apply inline-flex h-11 min-w-11 items-center justify-center gap-2 border border-white/15 bg-obsidian/70 px-3 text-sm text-silver backdrop-blur transition-colors duration-300 hover:border-gold hover:text-gold disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-white/15 disabled:hover:text-silver;
+  }
+}
+
+/* Subtle film grain for opaque editorial sections (inline SVG, no request). */
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+@keyframes scroll-cue {
+  0% { transform: scaleY(0); transform-origin: top; }
+  50% { transform: scaleY(1); transform-origin: top; }
+  51% { transform: scaleY(1); transform-origin: bottom; }
+  100% { transform: scaleY(0); transform-origin: bottom; }
+}
+.scroll-cue { animation: scroll-cue 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+@keyframes load-bar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(250%); }
+}
+.load-bar { animation: load-bar 1.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
